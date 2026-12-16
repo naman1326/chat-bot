@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+frontend/dist/
+runtime/dist/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+runtime/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test coverage
+coverage/
