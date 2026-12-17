@@ -1,16 +1,28 @@
 # Dependencies
 node_modules/
-backend/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
 backend/.venv/
 backend/venv/
+.venv/
+venv/
 frontend/dist/
 runtime/dist/
+.vite/
+*.tsbuildinfo
 
 # Environment
 .env
+.env.*
+!.env.example
 backend/.env
 frontend/.env
 runtime/.env
+
+# Local test scratch
+test_payload.json
 
 # IDE
 .vscode/
